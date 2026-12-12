@@ -5,11 +5,11 @@ from pathlib import Path
 import subprocess
 import sys
 import unpack
-ARCHIVE = 'claude-vps-desktop-0.3.0-setup13.zip'
-SHA256 = 'b78bc6215b1847e4f51e188439b2c9fb9c9634f3536cfc9072b125b328dd7048'
+ARCHIVE = 'claude-vps-desktop-0.3.0-setup14.zip'
+SHA256 = '28a8ee092efe0c9f7a157605b28c9c209b99157c62cc00e647457c0358ed1c80'
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--destination',type=Path,default=Path.home()/'.claude-vps-installer'/'0.3.0-setup13')
+    p.add_argument('--destination',type=Path,default=Path.home()/'.claude-vps-installer'/'0.3.0-setup14')
     p.add_argument('--verify-only',action='store_true')
     args,forwarded=p.parse_known_args()
     if not args.verify_only and not any(x in forwarded for x in ('--dedicated-server','--client-only')):
