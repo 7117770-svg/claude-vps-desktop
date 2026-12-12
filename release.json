@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "release": "0.3.0-setup12",
+  "release": "0.3.0-setup13",
   "files": {
-    "install.py": "cc4fbb36b59d9020c7f247da3cdc10b056149caad119c7ca07617fdf7aafd696",
+    "install.py": "ce7b2c0657ec0e344c102869387a3dbcb452b7ed5a1adaab312d9bb8044817e8",
     "unpack.py": "436cbfc863ca93792288430bb7233422d7a8ad03632ce5475e7ef1438fea8b2d",
-    "claude-vps-desktop-0.3.0-setup12.zip": "0219a0a7655ef921050656ad178093e850c443938d562c95e9eab73fd2fb486c"
+    "claude-vps-desktop-0.3.0-setup13.zip": "b78bc6215b1847e4f51e188439b2c9fb9c9634f3536cfc9072b125b328dd7048"
   }
 }
